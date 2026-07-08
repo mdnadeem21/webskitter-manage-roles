@@ -1,7 +1,7 @@
 const User = require("../../app/models/user.models")
 const bcryptjs = require('bcryptjs')
 const jwt = require('jsonwebtoken')
-const sendEmail = require("../../app/config/emailConfig");
+const sendEmail = require("../../app/utils/sendEmail");
 const OtpModel = require("../../app/models/otp.model");
 
 class UserController {
