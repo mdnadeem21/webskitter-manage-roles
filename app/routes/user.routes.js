@@ -11,6 +11,7 @@ router.get('/login/page',UserController.login)
 router.get('/login',UserController.loginUser)
 router.get('/dashboard',AuthCheck,UserController.dashboard);
 router.get('/logout',AuthCheck,UserController.logout);
+router.post('/verify-otp',UserController.verifyOtp)
 
 //admin
 router.get('/admin/login',UserController.adminlogin)
